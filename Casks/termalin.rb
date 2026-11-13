@@ -7,8 +7,8 @@
 # URLs; the build is signed with Developer ID and notarized.
 
 cask "termalin" do
-  version "0.1.50"
-  sha256 "0d36c616ecabe4aad8edd8d02d190d93b8e530a74bcbc89d717ef1fee785ccfd"
+  version "0.1.51"
+  sha256 "4c053cf91f4c4f8fc2ec3d1e9c46fde0db27026e07c25afc13ed47a865dd12cd"
 
   url "https://termal.in/download/Termalin-#{version}-macos.dmg",
       verified: "termal.in/download/"
